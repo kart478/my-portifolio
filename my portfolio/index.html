@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CHRISTOPHER ESSEL HAMMOND - Software Developer Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'inter': ['Inter', 'sans-serif'],
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 0.5s ease-in-out',
+                        'slide-up': 'slideUp 0.6s ease-out',
+                        'bounce-slow': 'bounce 2s infinite',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' },
+                        },
+                        slideUp: {
+                            '0%': { transform: 'translateY(20px)', opacity: '0' },
+                            '100%': { transform: 'translateY(0)', opacity: '1' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50 dark:bg-gray-900 text-gray-900 dark:text-gray-100 smooth-scroll">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-white/90 dark:bg-gray-800/90 backdrop-blur-md z-50 border-b border-gray-200 dark:border-gray-700">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <div class="text-2xl font-bold gradient-text">KARL</div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="nav-link hover:text-purple-600 dark:hover:text-purple-400">Home</a>
+                    <a href="#about" class="nav-link hover:text-purple-600 dark:hover:text-purple-400">About</a>
+                    <a href="#projects" class="nav-link hover:text-purple-600 dark:hover:text-purple-400">Projects</a>
+                    <a href="#skills" class="nav-link hover:text-purple-600 dark:hover:text-purple-400">Skills</a>
+                    <a href="#experience" class="nav-link hover:text-purple-600 dark:hover:text-purple-400">Experience</a>
+                    <a href="#contact" class="nav-link hover:text-purple-600 dark:hover:text-purple-400">Contact</a>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <button id="theme-toggle" class="p-2 rounded-lg hover:bg-gray-200 dark:hover:bg-gray-700 transition">
+                        <i class="fas fa-moon dark:hidden"></i>
+                        <i class="fas fa-sun hidden dark:block"></i>
+                    </button>
+                    <button id="mobile-menu-toggle" class="md:hidden p-2">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white dark:bg-gray-800 border-t border-gray-200 dark:border-gray-700">
+            <div class="px-6 py-4 space-y-3">
+                <a href="#home" class="block nav-link hover:text-purple-600 dark:hover:text-purple-400">Home</a>
+                <a href="#about" class="block nav-link hover:text-purple-600 dark:hover:text-purple-400">About</a>
+                <a href="#projects" class="block nav-link hover:text-purple-600 dark:hover:text-purple-400">Projects</a>
+                <a href="#skills" class="block nav-link hover:text-purple-600 dark:hover:text-purple-400">Skills</a>
+                <a href="#experience" class="block nav-link hover:text-purple-600 dark:hover:text-purple-400">Experience</a>
+                <a href="#contact" class="block nav-link hover:text-purple-600 dark:hover:text-purple-400">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center justify-center px-6 pt-20">
+        <div class="container mx-auto text-center">
+            <div class="animate-fade-in">
+                <h1 class="text-5xl md:text-7xl font-bold mb-6">
+                    Hi, I'm <span class="gradient-text">CHRISTOPHER ESSEL HAMMOND</span>
+                </h1>
+                <div class="text-2xl md:text-3xl mb-6 text-gray-600 dark:text-gray-400 font-medium">
+                    Software Engineer | Web Developer | Problem Solver
+                </div>
+                <p class="text-lg md:text-xl text-gray-600 dark:text-gray-400 mb-8 max-w-2xl mx-auto">
+                    I'm a software developer building innovative solutions with modern technologies. 
+                    I love turning ideas into reality through clean, efficient code.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="#projects" class="px-8 py-3 bg-gradient-to-r from-purple-600 to-purple-800 text-white rounded-full hover:shadow-lg transform hover:scale-105 transition duration-300">
+                        View Projects
+                    </a>
+                    <a href="#contact" class="px-8 py-3 border-2 border-purple-600 text-purple-600 dark:text-purple-400 rounded-full hover:bg-purple-600 hover:text-white transition duration-300">
+                        Contact Me
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 px-6 bg-white dark:bg-gray-800">
+        <div class="container mx-auto">
+            <h2 class="text-4xl font-bold text-center mb-12 gradient-text">About Me</h2>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="animate-slide-up">
+                    <img src="assets/profile.jpg" alt="Profile" class="rounded-full w-64 h-64 mx-auto object-cover shadow-2xl">
+                </div>
+                <div class="space-y-6">
+                    <p class="text-lg text-gray-700 dark:text-gray-300">
+                        I'm a passionate Software Engineer and Web Developer focused on building user-focused, real-world solutions. 
+                        My journey into software engineering began with a curiosity about how technology shapes our daily lives, 
+                        evolving into a deep commitment to creating meaningful digital experiences.
+                    </p>
+                    <p class="text-lg text-gray-700 dark:text-gray-300">
+                        With expertise in modern web technologies, I specialize in developing scalable applications that solve 
+                        real problems and deliver exceptional user experiences. I believe in writing clean, maintainable code 
+                        and continuously learning to stay at the forefront of technology.
+                    </p>
+                    <p class="text-lg text-gray-700 dark:text-gray-300">
+                        I'm always excited to collaborate on innovative projects and contribute to teams that value creativity, 
+                        technical excellence, and user-centric design. Let's build something amazing together!
+                    </p>
+                    <div class="flex flex-wrap gap-3">
+                        <span class="px-4 py-2 bg-purple-100 dark:bg-purple-900 text-purple-800 dark:text-purple-200 rounded-full text-sm font-medium">
+                            Problem Solver
+                        </span>
+                        <span class="px-4 py-2 bg-blue-100 dark:bg-blue-900 text-blue-800 dark:text-blue-200 rounded-full text-sm font-medium">
+                            Team Player
+                        </span>
+                        <span class="px-4 py-2 bg-green-100 dark:bg-green-900 text-green-800 dark:text-green-200 rounded-full text-sm font-medium">
+                            Quick Learner
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 px-6 bg-gray-50 dark:bg-gray-900">
+        <div class="container mx-auto">
+            <h2 class="text-4xl font-bold text-center mb-12 gradient-text">Featured Projects</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1: Real-time Chat Application -->
+                <div class="card-hover bg-white dark:bg-gray-800 rounded-xl shadow-lg overflow-hidden">
+                    <div class="h-48 bg-gradient-to-br from-blue-400 to-purple-600 flex items-center justify-center">
+                        <i class="fas fa-comments text-white text-4xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Real-time Chat Application</h3>
+                        <p class="text-gray-600 dark:text-gray-400 mb-4">
+                            Full-featured chat application with real-time messaging, user authentication, and online status tracking using Socket.io.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="skill-badge px-3 py-1 bg-blue-100 dark:bg-blue-900 text-blue-800 dark:text-blue-200 rounded-full text-xs">Socket.io</span>
+                            <span class="skill-badge px-3 py-1 bg-green-100 dark:bg-green-900 text-green-800 dark:text-green-200 rounded-full text-xs">Node.js</span>
+                            <span class="skill-badge px-3 py-1 bg-yellow-100 dark:bg-yellow-900 text-yellow-800 dark:text-yellow-200 rounded-full text-xs">MongoDB</span>
+                            <span class="skill-badge px-3 py-1 bg-cyan-100 dark:bg-cyan-900 text-cyan-800 dark:text-cyan-200 rounded-full text-xs">Express</span>
+                        </div>
+                        <div class="flex gap-4">
+                            <a href="https://github.com/kart478?tab=projects" target="_blank" class="text-purple-600 dark:text-purple-400 hover:underline">
+                                <i class="fas fa-external-link-alt mr-1"></i> Live Demo
+                            </a>
+                            <a href="https://github.com/kart478?tab=projects" target="_blank" class="text-gray-600 dark:text-gray-400 hover:underline">
+                                <i class="fab fa-github mr-1"></i> GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: Task Manager App -->
+                <div class="card-hover bg-white dark:bg-gray-800 rounded-xl shadow-lg overflow-hidden">
+                    <div class="h-48 bg-gradient-to-br from-green-400 to-blue-600 flex items-center justify-center">
+                        <i class="fas fa-tasks text-white text-4xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Task Manager App</h3>
+                        <p class="text-gray-600 dark:text-gray-400 mb-4">
+                            Full-stack CRUD application for task management with drag-and-drop functionality, due dates, and priority levels.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="skill-badge px-3 py-1 bg-cyan-100 dark:bg-cyan-900 text-cyan-800 dark:text-cyan-200 rounded-full text-xs">React</span>
+                            <span class="skill-badge px-3 py-1 bg-purple-100 dark:bg-purple-900 text-purple-800 dark:text-purple-200 rounded-full text-xs">Node.js</span>
+                            <span class="skill-badge px-3 py-1 bg-emerald-100 dark:bg-emerald-900 text-emerald-800 dark:text-emerald-200 rounded-full text-xs">MongoDB</span>
+                            <span class="skill-badge px-3 py-1 bg-teal-100 dark:bg-teal-900 text-teal-800 dark:text-teal-200 rounded-full text-xs">Tailwind CSS</span>
+                        </div>
+                        <div class="flex gap-4">
+                            <a href="https://github.com/kart478?tab=projects" target="_blank" class="text-purple-600 dark:text-purple-400 hover:underline">
+                                <i class="fas fa-external-link-alt mr-1"></i> Live Demo
+                            </a>
+                            <a href="https://github.com/kart478?tab=projects" target="_blank" class="text-gray-600 dark:text-gray-400 hover:underline">
+                                <i class="fab fa-github mr-1"></i> GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: Responsive E-commerce UI -->
+                <div class="card-hover bg-white dark:bg-gray-800 rounded-xl shadow-lg overflow-hidden">
+                    <div class="h-48 bg-gradient-to-br from-pink-400 to-orange-600 flex items-center justify-center">
+                        <i class="fas fa-shopping-cart text-white text-4xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Responsive E-commerce UI</h3>
+                        <p class="text-gray-600 dark:text-gray-400 mb-4">
+                            Modern e-commerce interface with product catalog, shopping cart, wishlist, and responsive design for all devices.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="skill-badge px-3 py-1 bg-orange-100 dark:bg-orange-900 text-orange-800 dark:text-orange-200 rounded-full text-xs">React</span>
+                            <span class="skill-badge px-3 py-1 bg-red-100 dark:bg-red-900 text-red-800 dark:text-red-200 rounded-full text-xs">HTML5</span>
+                            <span class="skill-badge px-3 py-1 bg-blue-100 dark:bg-blue-900 text-blue-800 dark:text-blue-200 rounded-full text-xs">CSS3</span>
+                            <span class="skill-badge px-3 py-1 bg-teal-100 dark:bg-teal-900 text-teal-800 dark:text-teal-200 rounded-full text-xs">Tailwind CSS</span>
+                        </div>
+                        <div class="flex gap-4">
+                            <a href="https://github.com/kart478?tab=projects" target="_blank" class="text-purple-600 dark:text-purple-400 hover:underline">
+                                <i class="fas fa-external-link-alt mr-1"></i> Live Demo
+                            </a>
+                            <a href="https://github.com/kart478?tab=projects" target="_blank" class="text-gray-600 dark:text-gray-400 hover:underline">
+                                <i class="fab fa-github mr-1"></i> GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 px-6 bg-white dark:bg-gray-800">
+        <div class="container mx-auto">
+            <h2 class="text-4xl font-bold text-center mb-12 gradient-text">Skills & Technologies</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <div class="text-4xl mb-4 text-purple-600 dark:text-purple-400">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3 class="font-bold mb-3">Programming Languages</h3>
+                    <div class="flex flex-wrap gap-2 justify-center">
+                        <span class="skill-badge px-3 py-2 bg-yellow-100 dark:bg-yellow-900 text-yellow-800 dark:text-yellow-200 rounded-full text-sm font-medium">JavaScript</span>
+                        <span class="skill-badge px-3 py-2 bg-blue-100 dark:bg-blue-900 text-blue-800 dark:text-blue-200 rounded-full text-sm font-medium">TypeScript</span>
+                        <span class="skill-badge px-3 py-2 bg-red-100 dark:bg-red-900 text-red-800 dark:text-red-200 rounded-full text-sm font-medium">HTML</span>
+                        <span class="skill-badge px-3 py-2 bg-blue-100 dark:bg-blue-900 text-blue-800 dark:text-blue-200 rounded-full text-sm font-medium">CSS</span>
+                    </div>
+                </div>
+
+                <div class="text-center">
+                    <div class="text-4xl mb-4 text-blue-600 dark:text-blue-400">
+                        <i class="fas fa-layer-group"></i>
+                    </div>
+                    <h3 class="font-bold mb-3">Frontend Frameworks</h3>
+                    <div class="flex flex-wrap gap-2 justify-center">
+                        <span class="skill-badge px-3 py-2 bg-cyan-100 dark:bg-cyan-900 text-cyan-800 dark:text-cyan-200 rounded-full text-sm font-medium">React</span>
+                        <span class="skill-badge px-3 py-2 bg-purple-100 dark:bg-purple-900 text-purple-800 dark:text-purple-200 rounded-full text-sm font-medium">Next.js</span>
+                        <span class="skill-badge px-3 py-2 bg-teal-100 dark:bg-teal-900 text-teal-800 dark:text-teal-200 rounded-full text-sm font-medium">Tailwind CSS</span>
+                    </div>
+                </div>
+
+                <div class="text-center">
+                    <div class="text-4xl mb-4 text-green-600 dark:text-green-400">
+                        <i class="fas fa-server"></i>
+                    </div>
+                    <h3 class="font-bold mb-3">Backend Technologies</h3>
+                    <div class="flex flex-wrap gap-2 justify-center">
+                        <span class="skill-badge px-3 py-2 bg-green-100 dark:bg-green-900 text-green-800 dark:text-green-200 rounded-full text-sm font-medium">Node.js</span>
+                        <span class="skill-badge px-3 py-2 bg-gray-100 dark:bg-gray-700 text-gray-800 dark:text-gray-200 rounded-full text-sm font-medium">Express</span>
+                        <span class="skill-badge px-3 py-2 bg-emerald-100 dark:bg-emerald-900 text-emerald-800 dark:text-emerald-200 rounded-full text-sm font-medium">MongoDB</span>
+                    </div>
+                </div>
+
+                <div class="text-center">
+                    <div class="text-4xl mb-4 text-orange-600 dark:text-orange-400">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3 class="font-bold mb-3">Tools & Others</h3>
+                    <div class="flex flex-wrap gap-2 justify-center">
+                        <span class="skill-badge px-3 py-2 bg-orange-100 dark:bg-orange-900 text-orange-800 dark:text-orange-200 rounded-full text-sm font-medium">Git</span>
+                        <span class="skill-badge px-3 py-2 bg-gray-100 dark:bg-gray-700 text-gray-800 dark:text-gray-200 rounded-full text-sm font-medium">GitHub</span>
+                        <span class="skill-badge px-3 py-2 bg-indigo-100 dark:bg-indigo-900 text-indigo-800 dark:text-indigo-200 rounded-full text-sm font-medium">VS Code</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-20 px-6 bg-gray-50 dark:bg-gray-900">
+        <div class="container mx-auto">
+            <h2 class="text-4xl font-bold text-center mb-12 gradient-text">Education & Experience</h2>
+            <div class="max-w-4xl mx-auto">
+                <!-- Education -->
+                <div class="mb-12">
+                    <h3 class="text-2xl font-bold mb-6 text-purple-600 dark:text-purple-400">Education</h3>
+                    <div class="space-y-6">
+                        <div class="bg-white dark:bg-gray-800 p-6 rounded-lg shadow-md card-hover"> 
+                            <div class="flex flex-col md:flex-row md:justify-between mb-2">
+                                <h4 class="text-xl font-semibold">Bachelor of Science in Software Engineering</h4>
+                                <span class="text-gray-600 dark:text-gray-400">2021 - 2025</span>
+                            </div>
+                            <p class="text-gray-600 dark:text-gray-400 mb-2">Ghana Communication Technology University
+                            </p>
+                            <p class="text-gray-700 dark:text-gray-300">
+                                Relevant coursework: Data Structures, Algorithms, Web Development, Database Systems, Cloud Computing
+                            </p>
+                            <div class="mt-3">
+                                <span class="text-sm text-purple-600 dark:text-purple-400 font-medium">GPA: 2.88/4.0</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Experience -->
+                <div>
+                    <h3 class="text-2xl font-bold mb-6 text-purple-600 dark:text-purple-400">Experience</h3>
+                    <div class="space-y-6">
+                        <div class="bg-white dark:bg-gray-800 p-6 rounded-lg shadow-md card-hover">
+                            <div class="flex flex-col md:flex-row md:justify-between mb-2">
+                                <h4 class="text-xl font-semibold">Greta D Shepherd 2 Basic troubleshooting intern</h4>
+                                <span class="text-gray-600 dark:text-gray-400"></span>
+                            </div>
+                            <p class="text-gray-600 dark:text-gray-400 mb-2">Greta d shepherd 2 Basic.</p>
+                            <ul class="text-gray-700 dark:text-gray-300 space-y-1">
+                                <li>• Assisted with commputer lab management</li>
+                                <li>• Supported typing , printing and formatting of documents</li>
+                                <li>• Assisted in maintaining school ICT equipments</li>
+                                <li>• troubleshooting , helped with hardware and software issues</li>
+                            </ul>
+                        </div>
+
+                        <div class="bg-white dark:bg-gray-800 p-6 rounded-lg shadow-md card-hover">
+                            <div class="flex flex-col md:flex-row md:justify-between mb-2">
+                                <h4 class="text-xl font-semibold">GHANA EDUCATION OFFICE INTERN (NSS)</h4>
+                                <span class="text-gray-600 dark:text-gray-400">2022 - Present</span>
+                            </div>
+                            <p class="text-gray-600 dark:text-gray-400 mb-2">GHANA EDUCATION OFFICE</p>
+                            <ul class="text-gray-700 dark:text-gray-300 space-y-1">
+                                <li>• Helped around  the office with both hardware and software problems</li>
+                                <li>• Assisted In preparing reports and basic computer usage</li>
+                                <li>• Created educational materials and coding exercises</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 px-6 bg-white dark:bg-gray-800">
+        <div class="container mx-auto">
+            <h2 class="text-4xl font-bold text-center mb-12 gradient-text">Get In Touch</h2>
+            <div class="grid md:grid-cols-2 gap-12 max-w-6xl mx-auto">
+                <div>
+                    <h3 class="text-2xl font-semibold mb-6">Let's Connect</h3>
+                    <p class="text-gray-700 dark:text-gray-300 mb-8">
+                        I'm always excited to collaborate on innovative projects and hear about new opportunities. 
+                        Whether you want to discuss technology, work together, or just say hello, feel free to reach out!
+                    </p>
+                    <div class="space-y-4">
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 bg-purple-100 dark:bg-purple-900 rounded-full flex items-center justify-center">
+                                <i class="fas fa-envelope text-purple-600 dark:text-purple-400"></i>
+                            </div>
+                            <div>
+                                <p class="font-semibold">Email</p>
+                                <p class="text-gray-600 dark:text-gray-400">boku56hson@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 bg-blue-100 dark:bg-blue-900 rounded-full flex items-center justify-center">
+                                <i class="fab fa-linkedin text-blue-600 dark:text-blue-400"></i>
+                            </div>
+                            <div>
+                                <p class="font-semibold">LinkedIn</p>
+                                <p class="text-gray-600 dark:text-gray-400">linkedin.com/in/Christopher Hammond</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 bg-gray-100 dark:bg-gray-700 rounded-full flex items-center justify-center">
+                                <i class="fab fa-github text-gray-600 dark:text-gray-400"></i>
+                            </div>
+                            <div>
+                                <p class="font-semibold">GitHub</p>
+                                <p class="text-gray-600 dark:text-gray-400">github.com/Chris Codes </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <form id="contact-form" class="space-y-6">
+                        <div>
+                            <label for="name" class="block text-sm font-medium mb-2">Name</label>
+                            <input type="text" id="name" name="name" required
+                                class="w-full px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-purple-600 focus:border-transparent dark:bg-gray-700 transition">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-medium mb-2">Email</label>
+                            <input type="email" id="email" name="email" required
+                                class="w-full px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-purple-600 focus:border-transparent dark:bg-gray-700 transition">
+                        </div>
+                        <div>
+                            <label for="message" class="block text-sm font-medium mb-2">Message</label>
+                            <textarea id="message" name="message" rows="4" required
+                                class="w-full px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-purple-600 focus:border-transparent dark:bg-gray-700 transition"></textarea>
+                        </div>
+                        <button type="submit"
+                            class="w-full px-6 py-3 bg-gradient-to-r from-purple-600 to-purple-800 text-white rounded-lg hover:shadow-lg transform hover:scale-105 transition duration-300">
+                            Send Message
+                        </button>
+                    </form>
+                    <div id="form-message" class="mt-4 hidden"></div>
+                    <p class="text-center text-gray-600 dark:text-gray-400 mt-6">
+                        Looking forward to hearing from you and creating something amazing together!
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12 px-6">
+        <div class="container mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-center mb-8">
+                <div class="mb-4 md:mb-0">
+                    <p>&copy; 2024 CHRISTOPHER ESSEL HAMMOND. All rights reserved.</p>
+                </div>
+                <div class="flex space-x-6">
+                    <a href="https://github.com/kart478?tab=projects" target="_blank" class="hover:text-purple-400 transition">
+                        <i class="fab fa-github text-xl"></i>
+                    </a>
+                    <a href="#" class="hover:text-purple-400 transition">
+                        <i class="fab fa-linkedin text-xl"></i>
+                    </a>
+                    <a href="#" class="hover:text-purple-400 transition">
+                        <i class="fab fa-twitter text-xl"></i>
+                    </a>
+                    <a href="#" class="hover:text-purple-400 transition">
+                        <i class="fab fa-instagram text-xl"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="text-center">
+                <p class="text-gray-400 italic">
+                    "The only way to do great work is to love what you do." - Steve Jobs
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

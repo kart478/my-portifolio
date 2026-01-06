@@ -1,0 +1,13 @@
+{
+  "name": "portfolio-website",
+  "version": "1.0.0",
+  "description": "Personal portfolio website for Christopher Essel Hammond",
+  "main": "index.html",
+  "scripts": {
+    "build": "if not exist dist mkdir dist && copy /Y *.html dist\\ >nul 2>&1 && xcopy /E /I /Y css dist\\css >nul 2>&1 && xcopy /E /I /Y js dist\\js >nul 2>&1 && xcopy /E /I /Y assets dist\\assets >nul 2>&1",
+    "start": "python -m http.server 8000"
+  },
+  "keywords": ["portfolio", "web-development", "software-engineering"],
+  "author": "Christopher Essel Hammond",
+  "license": "MIT"
+}
